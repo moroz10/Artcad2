@@ -5,13 +5,13 @@
 #include <Arduino_JSON.h>
 #include <ESP32Servo.h>
 
-#define AIN1 16
-#define BIN1 33
-#define AIN2 17
-#define BIN2 14
-#define PWMA 5
-#define PWMB 13
-#define STBY 4
+#define AIN1 13 // ESP32 Pin D13 to TB6612FNG Pin AIN1
+#define BIN1 16 // ESP32 Pin D12 to TB6612FNG Pin BIN1
+#define AIN2 14 // ESP32 Pin D14 to TB6612FNG Pin AIN2
+#define BIN2 27 // ESP32 Pin D27 to TB6612FNG Pin BIN2
+#define PWMA 21 // ESP32 Pin D26 to TB6612FNG Pin PWMA
+#define PWMB 26 // ESP32 Pin D25 to TB6612FNG Pin PWMB
+#define STBY 33 // ESP32 Pin D33 to TB6612FNG Pin STBY
 
 const char* ssid = "Moroz";
 const char* password = "87654321";
